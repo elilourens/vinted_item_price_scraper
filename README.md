@@ -1,1 +1,1 @@
-# vinted_item_price_scraper
+# item_price_scraper
